@@ -52,7 +52,7 @@ starter 使用 Blur 7。脱敏偏移量按 Unicode 码点计算，而不是 UTF-
 
 # 开发
 
-使用 JDK 25 和 Maven 3.9.x，在仓库根目录执行：
+使用 JDK 25 和 Maven 3.10.3，在仓库根目录执行：
 
 ```shell
 mvn -B -ntp clean verify
