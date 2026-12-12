@@ -50,7 +50,7 @@ The starter uses Blur 7. Masking offsets count Unicode code points instead of UT
 
 # Development
 
-Use JDK 25 and Maven 3.9.x. From the repository root, run:
+Use JDK 25 and Maven 3.10.3. From the repository root, run:
 
 ```shell
 mvn -B -ntp clean verify
