@@ -31,7 +31,7 @@ SPDX-License-Identifier: Apache-2.0
     <properties>
         <blur.version>7.0.0</blur.version>
         <maven.compiler.parameters>true</maven.compiler.parameters>
-        <spring-boot.version>4.1.1</spring-boot.version>
+        <spring-boot.version>4.2.0</spring-boot.version>
     </properties>
 
     <scm>
